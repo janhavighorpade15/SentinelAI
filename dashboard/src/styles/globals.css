@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 13% 9%;
+  --foreground: 210 20% 96%;
+  --card: 220 14% 12%;
+  --card-foreground: 210 20% 96%;
+  --muted: 220 10% 16%;
+  --muted-foreground: 215 14% 70%;
+  --border: 220 12% 22%;
+  --primary: 191 90% 47%;
+  --primary-foreground: 222 47% 11%;
+  --success: 142 76% 36%;
+  --warning: 36 92% 50%;
+  --danger: 0 72% 51%;
+  --radius: 0.6rem;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground font-sans antialiased;
+  background-image: radial-gradient(circle at 100% 0%, rgba(0, 157, 191, 0.14), transparent 34%),
+    radial-gradient(circle at 0% 100%, rgba(17, 153, 120, 0.1), transparent 28%);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}

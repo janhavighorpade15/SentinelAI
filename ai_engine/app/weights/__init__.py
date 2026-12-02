@@ -1,0 +1,1 @@
+"""Model weights package marker."""
